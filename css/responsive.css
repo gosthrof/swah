@@ -1,0 +1,66 @@
+/* Responsive styles for Team Faten Taekwondo website */
+
+/* Mobile styles */
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    header {
+        text-align: center;
+    }
+
+    nav {
+        display: block;
+        width: 100%;
+    }
+
+    nav ul {
+        padding: 0;
+        list-style: none;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* Tablet styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+    body {
+        font-size: 18px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .gallery img {
+        width: 48%;
+        height: auto;
+        margin: 1%;
+    }
+}
+
+/* Desktop styles */
+@media (min-width: 1025px) {
+    body {
+        font-size: 20px;
+    }
+
+    .gallery img {
+        width: 30%;
+        height: auto;
+        margin: 1.5%;
+    }
+}
